@@ -1,0 +1,7 @@
+{
+  "name":"loanscope",
+  "private":true,
+  "scripts":{"build":"tsc --strict --noEmit --target ES2022 --module ESNext --moduleResolution bundler --jsx react-jsx main.tsx && vite build"},
+  "dependencies":{"react":"19.1.1","react-dom":"19.1.1"},
+  "devDependencies":{"typescript":"5.9.2","@types/react":"19.1.10","@types/react-dom":"19.1.9","vite":"^7.1.3"}
+}

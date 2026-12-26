@@ -1,0 +1,15 @@
+name: Verify LoanScope
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build -d --wait
+      - run: docker compose exec -T app python -m unittest -v
+      - run: curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8000/ | grep LoanScope
+      - if: failure()
+        run: docker compose logs
