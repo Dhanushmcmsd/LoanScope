@@ -1,5 +1,7 @@
 # ◒ LoanScope
 
+[![Verify LoanScope](https://github.com/Dhanushmcmsd/LoanScope/actions/workflows/check.yml/badge.svg)](https://github.com/Dhanushmcmsd/LoanScope/actions/workflows/check.yml)
+
 A loan operations workspace for two fictional lenders in Bengaluru. Compare a branch analyst’s report with a company manager’s view, follow an access denial into the audit trail, and measure how a policy assistant handles missing evidence.
 
 **React · TypeScript · FastAPI · PostgreSQL · optional Ollama**
